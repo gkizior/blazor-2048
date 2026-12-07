@@ -52,6 +52,11 @@ updates:
   # mermaid-cli + puppeteer for DocsBuilder's diagram pre-rendering (build-time only).
   - package-ecosystem: "npm"
     directory: "/tools/mermaid"
+    ignore:
+      # Hold puppeteer at 25.x: the latest @mermaid-js/mermaid-cli (12.2.0) declares peer puppeteer ^25,
+      # so puppeteer 26 breaks `npm ci` (ERESOLVE). Remove this once mermaid-cli supports puppeteer 26.
+      - dependency-name: "puppeteer"
+        update-types: ["version-update:semver-major"]
     schedule:
       interval: "weekly"
       day: "monday"
