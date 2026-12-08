@@ -11,4 +11,4 @@
 - [x] T007 Sweep README, docs, meta, social preview, and every spec that states the current target or versions; add 015 to the docs sidebar and spec index
 - [x] T008 Update footer / E2E tests and comments that assert ".NET 10"
 - [x] T009 Full suite with `RUN_E2E=1`; compare publish file lists; 10x10 PerfTrace sanity check
-- [ ] T010 Open the PR, squash-merge after CI, confirm the live footer shows .NET 11 and the merge SHA; update the repo description and topics
+- [x] T010 Open the PR, squash-merge after CI, confirm the live footer shows .NET 11 and the merge SHA; update the repo description and topics — [PR #14](https://github.com/gkizior/blazor-2048/pull/14) merged as [`83adb8a`](https://github.com/gkizior/blazor-2048/commit/83adb8a); live footer and repo description/topics confirmed (ticked in [016](../016-dependency-refresh-dec-2026/spec.md))

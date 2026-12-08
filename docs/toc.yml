@@ -141,3 +141,10 @@
           href: ../specs/015-dotnet-11/plan.md
         - name: Tasks
           href: ../specs/015-dotnet-11/tasks.md
+    - name: 016 Dependency refresh (Dec 2026)
+      href: ../specs/016-dependency-refresh-dec-2026/spec.md
+      items:
+        - name: Plan
+          href: ../specs/016-dependency-refresh-dec-2026/plan.md
+        - name: Tasks
+          href: ../specs/016-dependency-refresh-dec-2026/tasks.md
